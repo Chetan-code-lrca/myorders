@@ -9,6 +9,7 @@ MyOrders is an Android app that recreates an order-history screen with Kotlin an
 - Filter orders by vehicle category (Two Wheeler / Four Wheeler)
 - Sort the visible results by amount (low-to-high or high-to-low)
 - Empty states when no orders match the current search or filter
+- Order totals formatted as Indian rupees with locale-aware grouping and no unnecessary decimal zeroes
 - Order actions for invoice, booking again, details, sharing, and reporting
 - Bottom navigation for Home, Orders, Payments, and Account
 - Material-based Android UI with View Binding
